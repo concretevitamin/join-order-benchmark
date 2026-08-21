@@ -1,3 +1,5 @@
+
+
 # join-order-benchmark
 
 This package contains the Join Order Benchmark (JOB) queries from:  
@@ -5,6 +7,8 @@ This package contains the Join Order Benchmark (JOB) queries from:
 by Viktor Leis, Andrey Gubichev, Atans Mirchev, Peter Boncz, Alfons Kemper, Thomas Neumann  
 PVLDB Volume 9, No. 3, 2015  
 [http://www.vldb.org/pvldb/vol9/p204-leis.pdf](http://www.vldb.org/pvldb/vol9/p204-leis.pdf)
+
+The benchmark queries are provided in this repository as individual SQL files.
 
 ### IMDB Data Set
 The CSV files used in the paper, which are from May 2013, can be found
